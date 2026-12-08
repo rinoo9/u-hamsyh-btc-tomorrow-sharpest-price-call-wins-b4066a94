@@ -4,6 +4,6 @@
 
 # BTC Tomorrow: Sharpest Price Call Wins
 
-Sideways to up. BTC ~$47,700 after rebounding from $40,875; a daily close above $50,000 opens $56,000. Invalidated on a daily close below $45,000.
+Dip-buyers who caught $40,833 are up ~13% and now sweat at $46,345: hold $46,191 and $50,000 is next; lose it and the $48,267 sellers win the day.
 
-A one-line BTC price call for tomorrow, entered in the make.fun bounty.
+A one-line BTC price call anchored on the live price, with one level deciding whether the rebound survives tomorrow.
